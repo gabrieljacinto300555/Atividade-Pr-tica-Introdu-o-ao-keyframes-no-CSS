@@ -1,0 +1,88 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #f4f4f4;
+}
+
+header {
+    background-color: #003366;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+nav {
+    background-color: #0055aa;
+    padding: 10px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: bold;
+}
+
+
+.banner {
+    text-align: center;
+    padding: 80px 20px;
+}
+
+.banner h1 {
+    font-size: 40px;
+    color: #003366;
+    margin-bottom: 15px;
+}
+
+.banner p {
+    font-size: 18px;
+    color: #555;
+    margin-bottom: 40px;
+}
+
+
+.botao {
+    position: relative;
+    padding: 15px 30px;
+    font-size: 18px;
+    border: none;
+    border-radius: 8px;
+    color: white;
+    cursor: pointer;
+    background-color: blue;
+    animation: moverBotao 4s infinite;
+}
+
+
+@keyframes moverBotao {
+    0% {
+        left: 0;
+        background-color: #0066ff;
+    }
+
+    50% {
+        left: 250px;
+        background-color: #ff3333;
+    }
+
+    100% {
+        left: 0;
+        background-color: #00aa55;
+    }
+}
+
+
+footer {
+    background-color: #003366;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 100px;
+}
